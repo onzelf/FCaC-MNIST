@@ -23,9 +23,9 @@ This repository contains a working **Proof-of-Concept (PoC)** for **Federated Co
 ## 📝 Quickstart Checklist
 
 1. ✅ `tofu apply`
-2. ✅ `bash Test_createEnvelope.sh` → obtain `envelope_id`
+2. ✅ `bash Test1A_createEnvelope.sh` → obtain `envelope_id`
 3. ✅   Verify evidence under `verifier/vault/<envelope_id>/...`
-4. ✅ `bash run_probe_eddsa.sh` → ALLOW/DENY admission checks
+4. ✅ `bash Test2A_run_probe_eddsa_nginx.sh` → ALLOW/DENY admission checks
 5. ✅   For a new training run:
    - Create new envelope again
    - Restart flower-server + clients if needed
